@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Expo
+.expo/
+
+# Environment variables
+.env
+
+# Android build
+android/.gradle/
+android/app/build/
+
+# iOS build
+ios/Pods/
+ios/build/
+
+# Build folders
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
